@@ -240,3 +240,16 @@ resultados_*.csv
 *.swp
 .DS_Store
 Thumbs.db
+# --- Modelo de votaciones ---
+# Datos: se descargan aparte (ver README). Incluye las tablas derivadas
+# de LAPOP (ideology_by_age.csv, traits_by_age.csv), que se regeneran solas.
+# LAPOP pide no redistribuir sus bases de datos.
+data/
+*Zone.Identifier
+
+# Resultados de las simulaciones (se regeneran con main.py, animate.py y sensitivity.py)
+resultados/
+
+# Imagenes usadas en el README (excepcion a *.png)
+!imagenes/*.png
+!web/img/*.png
