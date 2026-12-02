@@ -54,8 +54,22 @@ Los resultados se guardan en la carpeta `resultados/`.
 
 ![Sensibilidad a la tolerancia](imagenes/sensitivity.png)
 
+## Autor
+
+**Tonatiuh Liera**
+
+Contacto: [LinkedIn](https://www.linkedin.com/in/tonatiuh-liera-374355438/)
+
 ## Créditos
 
 La estructura del modelo de Monte Carlo (población por edades, función de probabilidad y votación) proviene del repositorio [giccunam/trends](https://github.com/giccunam/trends). Sobre esa base se agregó el rasgo de ideología y la dinámica de opinión.
 
 Parte del código de este proyecto se desarrolló con la asistencia de **Claude** (Anthropic), mediante Claude Code. Claude participó en la implementación del rasgo de ideología, la tolerancia individual, la lectura de los datos del INEGI y de LAPOP, las visualizaciones, las animaciones y el análisis de sensibilidad.
+
+## Referencias
+
+- Pabjan, B. y Pękalski, A. (2008). Model of opinion forming and voting. *Physica A: Statistical Mechanics and its Applications*, 387(24), 6183-6189. https://doi.org/10.1016/j.physa.2008.07.003 · [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0378437108006079)
+- Márquez, J. y Aparicio, F. J. (2010). Un modelo Monte Carlo para la Cámara de Diputados en México. *Política y Gobierno*, 17(2). [SciELO](https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1665-20372010000200005)
+- Parametria. (2024). La explicación más obvia: el voto de bolsillo. [parametria.com.mx](https://parametria.com.mx/la-explicacion-mas-obvia-el-voto-de-bolsillo/)
+- Ortega, C. (s.f.). Comportamiento electoral: qué es, factores clave y cómo medirlo. *QuestionPro Blog*. [questionpro.com](https://www.questionpro.com/blog/es/comportamiento-electoral/#Factores_que_determinan_el_comportamiento_del_votante)
+- Ortega, C. (s.f.). Predicción del voto: metodología, herramientas y precisión electoral. *QuestionPro Blog*. [questionpro.com](https://www.questionpro.com/blog/es/prediccion-del-voto/#Como_se_estructura_un_estudio_de_prediccion_electoral_riguroso)
