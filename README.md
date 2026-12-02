@@ -12,6 +12,42 @@ Modelo basado en agentes con **Monte Carlo** para estudiar cómo cambia la inten
 
 Como las personas y las conversaciones se sortean al azar, cada ejecución es un escenario distinto (Monte Carlo).
 
+## Ecuaciones implementadas
+
+**1. Tolerancia de cada persona** (`bounded_confidence.py`)
+
+$$\varepsilon_i = \max\Big(\varepsilon_0\,(1-\kappa_1|x_i|)\,(1-\kappa_2\,p_i)\,(1-\kappa_3\,I_i),\ \varepsilon_{min}\Big)$$
+
+donde $x_i$ es la ideología (-1 a 1), $p_i$ vale 1 si es partidista y 0 si no, e $I_i$ es el interés en la política (0 a 1). Valores: $\varepsilon_0=0.4$, $\kappa_1=0.5$, $\kappa_2=0.5$, $\kappa_3=0.3$, $\varepsilon_{min}=0.02$.
+
+**2. Regla de confianza acotada (Deffuant)** (`people.py`)
+
+$$\text{si } |x_i - x_j| < \varepsilon_i: \quad x_i(t+1) = x_i(t) + \mu\,w_{ij}\,\big(x_j(t) - x_i(t)\big)$$
+
+con $\mu = 0.5$ y $w_{ij} = 1$. El contacto $j$ se elige al azar.
+
+**3. Voto por cercanía ideológica (Hotelling-Downs)** (`people.py`)
+
+$$\text{voto}_i = \arg\min_{c} |x_i - x_c|, \qquad x_A=-0.6,\ x_B=0,\ x_C=0.6$$
+
+**4. Escala LAPOP (1-10) a ideología** (`ideology.py`)
+
+$$x_i \sim U\big[-1+0.2(k-1),\ -1+0.2k\big]$$
+
+donde $k$ se sortea con las proporciones $p_k$ de la encuesta en el grupo de edad de la persona.
+
+**5. Interés en la política** (`ideology.py`)
+
+$$I_i = \frac{4 - \text{pol1}}{3}$$
+
+donde pol1 va de 1 (mucho) a 4 (nada).
+
+**6. Grupo de edad 15-19 ajustado a edad de votar** (`population.py`)
+
+$$\text{pct}' = \text{pct}\cdot\frac{\text{edad}_{max} - 18 + 1}{\text{edad}_{max} - \text{edad}_{min} + 1}$$
+
+Del grupo 15-19 solo cuentan las personas de 18 y 19 años.
+
 ## Instalación
 
 Con Python 3 (Linux, macOS o WSL), instala los requerimientos en un entorno virtual:
