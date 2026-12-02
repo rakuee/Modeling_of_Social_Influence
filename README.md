@@ -56,4 +56,6 @@ Los resultados se guardan en la carpeta `resultados/`.
 
 ## Créditos
 
+La estructura del modelo de Monte Carlo (población por edades, función de probabilidad y votación) proviene del repositorio [giccunam/trends](https://github.com/giccunam/trends). Sobre esa base se agregó el rasgo de ideología y la dinámica de opinión.
+
 Parte del código de este proyecto se desarrolló con la asistencia de **Claude** (Anthropic), mediante Claude Code. Claude participó en la implementación del rasgo de ideología, la tolerancia individual, la lectura de los datos del INEGI y de LAPOP, las visualizaciones, las animaciones y el análisis de sensibilidad.
